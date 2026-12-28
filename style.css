@@ -1,0 +1,40 @@
+body{
+    min-height: 100vh;
+    margin:0 auto;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(103, 95, 95);
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    background-color: green;
+    color: wheat;
+    border-radius: 10px;
+}
+
+.container{
+      margin:0 auto;
+    display: flex;
+    justify-content: center;
+}
+
+p{
+    margin:0 auto;
+    display: flex;
+    justify-content: center;
+    background-color: green;
+    width: fit-content;
+    color: wheat;
+    font-size: 30px;
+    margin-bottom: 20px ;
+    border-radius: 10px;
+}
+
+button{
+    margin:0 auto;
+    display: flex;
+    font-size: 15px;
+    background-color: rgb(110, 142, 112);
+    border-radius: 10px;
+}
